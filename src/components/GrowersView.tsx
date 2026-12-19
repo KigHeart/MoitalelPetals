@@ -68,7 +68,7 @@ export const GrowersView: React.FC<GrowersViewProps> = ({
               )}
               <button
                 type="button"
-                onClick={() => onShopCategory(grower.featuredCategory)
+                onClick={() => onShopCategory(grower.featuredCategory)}
                 className="inline-flex items-center gap-1.5 min-h-[40px] text-sm font-medium text-[#161B17] hover:text-[#1F4432] underline underline-offset-4 decoration-[#D4DAD0] hover:decoration-[#1F4432] cursor-pointer"
               >
                 <span>Shop {grower.featuredCategory}</span>
