@@ -67,7 +67,7 @@ export const SellView: React.FC<SellViewProps> = ({
   const [description, setDescription] = useState('');
   const [category, setCategory] = useState<FlowerCategory>('bouquets');
   const [occasion, setOccasion] = useState<FlowerOccasion>('everyday');
-  const [price, setPrice] = useState('48');
+  const [price, setPrice] = useState('2500');
   const [stemCount, setStemCount] = useState('16');
   const [freshnessDays, setFreshnessDays] = useState('10');
   const [stock, setStock] = useState('12');
@@ -100,8 +100,8 @@ export const SellView: React.FC<SellViewProps> = ({
       setError('Add a short description noting stems, scent, or care.');
       return;
     }
-    if (!Number.isFinite(parsedPrice) || parsedPrice < 1 || parsedPrice > 5000) {
-      setError('Price must be between $1 and $5,000 USD.');
+    if (!Number.isFinite(parsedPrice) || parsedPrice < 100 || parsedPrice > 500000) {
+      setError('Price must be between KSh 100 and KSh 500,000.');
       return;
     }
 
@@ -193,7 +193,7 @@ export const SellView: React.FC<SellViewProps> = ({
               Publish a new arrangement
             </h2>
             <p className="mt-1 text-xs text-[#5A635B]">
-              Prices are stored in USD and automatically displayed in USD or KSh for buyers.
+              Enter your selling price in Kenyan Shillings (KSh) for local buyers.
             </p>
           </div>
 
@@ -286,13 +286,14 @@ export const SellView: React.FC<SellViewProps> = ({
 
             <div>
               <label htmlFor="sell-price" className="block text-xs font-medium text-[#161B17] mb-1">
-                Price (USD)
+                Price (KSh)
               </label>
               <input
                 id="sell-price"
                 type="number"
-                min={1}
-                max={5000}
+                min={100}
+                max={500000}
+                step={50}
                 required
                 value={price}
                 onChange={(e) => setPrice(e.target.value)}
@@ -384,17 +385,18 @@ export const SellView: React.FC<SellViewProps> = ({
           {/* Studio Photo Selector */}
           <div>
             <p className="text-xs font-medium text-[#161B17] mb-2">Choose showcase photo</p>
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-3 gap-2.5">
               {IMAGE_PRESETS.map((preset) => {
                 const selected = imagePreset === preset.url;
                 return (
                   <button
                     key={preset.url}
                     type="button"
+                    title={preset.label}
                     onClick={() => setImagePreset(preset.url)}
                     aria-label={preset.label}
-                    className={`aspect-square rounded-lg overflow-hidden border-2 transition-colors cursor-pointer ${
-                      selected ? 'border-[#1F4432]' : 'border-transparent opacity-75 hover:opacity-100'
+                    className={`aspect-[4/3] rounded-lg overflow-hidden border-2 transition-colors cursor-pointer ${
+                      selected ? 'border-[#1F4432]' : 'border-transparent opacity-80 hover:opacity-100'
                     }`}
                   >
                     <SmartImage src={preset.url} alt={preset.label} />

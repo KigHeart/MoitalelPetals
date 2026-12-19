@@ -3,6 +3,7 @@ import { ArrowRight, Heart, Plus, Search } from 'lucide-react';
 import {
   CATEGORY_OPTIONS,
   formatMoney,
+  FREE_DELIVERY_THRESHOLD,
   HERO_IMAGE,
   OCCASION_OPTIONS,
 } from '../data/studioCatalog';
@@ -18,7 +19,6 @@ interface ShopViewProps {
   listings: FlowerListing[];
   loadingListings: boolean;
   currency: CurrencyCode;
-  onChangeCurrency: (currency: CurrencyCode) => void;
   favoriteIds: Set<string>;
   onToggleFavorite: (flower: FlowerListing) => void;
   onSelectFlower: (flower: FlowerListing) => void;
@@ -33,7 +33,6 @@ export const ShopView: React.FC<ShopViewProps> = ({
   listings,
   loadingListings,
   currency,
-  onChangeCurrency,
   favoriteIds,
   onToggleFavorite,
   onSelectFlower,
@@ -102,7 +101,7 @@ export const ShopView: React.FC<ShopViewProps> = ({
           <div className="lg:col-span-7 relative rounded-2xl overflow-hidden bg-[#ECEFE9] aspect-[16/10] lg:aspect-auto lg:min-h-[480px]">
             <SmartImage
               src={HERO_IMAGE}
-              alt="Sculptural arrangement of highland cream garden roses, blush ranunculus, white delphinium, and silver eucalyptus"
+              alt="Fresh mixed bouquets of peach and crimson roses, white lilies, cobalt blue delphinium, purple statice, and eucalyptus on a wooden florist table"
               fallbackTitle="Moitalel Flowers"
               className="w-full h-full object-cover"
             />
@@ -117,7 +116,7 @@ export const ShopView: React.FC<ShopViewProps> = ({
           </div>
           <div>
             <p className="font-medium text-[#161B17]">Same-day local couriers</p>
-            <p className="mt-1 text-xs text-[#5A635B]">Free delivery on orders over {formatMoney(75, currency)}</p>
+            <p className="mt-1 text-xs text-[#5A635B]">Free delivery on orders over {formatMoney(FREE_DELIVERY_THRESHOLD, currency)}</p>
           </div>
           <div>
             <p className="font-medium text-[#161B17]">Independent growers</p>
@@ -178,23 +177,6 @@ export const ShopView: React.FC<ShopViewProps> = ({
               <option value="price_asc">Price: Low to High</option>
               <option value="price_desc">Price: High to Low</option>
             </select>
-
-            <div className="inline-flex items-center p-1 rounded-lg bg-[#ECEFE9]" role="group" aria-label="Currency selector">
-              {(['USD', 'KES'] as CurrencyCode[]).map((code) => (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => onChangeCurrency(code)}
-                  className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors cursor-pointer whitespace-nowrap ${
-                    currency === code
-                      ? 'bg-white text-[#161B17] shadow-xs'
-                      : 'text-[#5A635B] hover:text-[#161B17]'
-                  }`}
-                >
-                  {code}
-                </button>
-              ))}
-            </div>
           </div>
         </div>
 

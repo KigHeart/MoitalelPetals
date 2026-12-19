@@ -1,6 +1,11 @@
 import React, { useState } from 'react';
 import { CheckCircle2, Minus, Plus, Trash2, X } from 'lucide-react';
-import { formatMoney, SIZE_MULTIPLIERS } from '../data/studioCatalog';
+import {
+  DELIVERY_FEE,
+  formatMoney,
+  FREE_DELIVERY_THRESHOLD,
+  SIZE_MULTIPLIERS,
+} from '../data/studioCatalog';
 import type { CartItem, CurrencyCode, PaymentMethod } from '../types';
 import { SmartImage } from './SmartImage';
 
@@ -24,8 +29,6 @@ interface CartDrawerProps {
   }) => Promise<string[]>;
   onViewOrders: () => void;
 }
-
-const FREE_DELIVERY_THRESHOLD = 75;
 
 function getTomorrowIso(): string {
   const d = new Date();
@@ -61,7 +64,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
   const subtotal = items.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0);
   const remainingForFree = Math.max(0, FREE_DELIVERY_THRESHOLD - subtotal);
-  const deliveryFee = items.length === 0 || subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : 8;
+  const deliveryFee = items.length === 0 || subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : DELIVERY_FEE;
   const grandTotal = subtotal + deliveryFee;
 
   const handleClose = () => {

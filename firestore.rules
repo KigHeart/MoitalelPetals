@@ -71,7 +71,7 @@ service cloud.firestore {
         && isValidStr(data.description, 4, 500)
         && data.category in ['bouquets', 'roses', 'wildflowers', 'orchids', 'dried', 'letterbox']
         && data.occasion in ['everyday', 'birthday', 'anniversary', 'sympathy', 'wedding', 'home']
-        && (data.price is int || data.price is float) && data.price >= 1 && data.price <= 5000
+        && (data.price is int || data.price is float) && data.price >= 1 && data.price <= 500000
         && (data.stemCount is int || data.stemCount is float) && data.stemCount >= 1 && data.stemCount <= 200
         && (data.freshnessDays is int || data.freshnessDays is float) && data.freshnessDays >= 1 && data.freshnessDays <= 365
         && (data.stock is int || data.stock is float) && data.stock >= 0 && data.stock <= 500
@@ -106,7 +106,7 @@ service cloud.firestore {
         && isValidStr(data.flowerTitle, 2, 80)
         && isValidImagePreset(data.imagePreset)
         && data.quantity is int && data.quantity >= 1 && data.quantity <= 50
-        && (data.unitPrice is int || data.unitPrice is float) && data.unitPrice >= 1 && data.unitPrice <= 10000
+        && (data.unitPrice is int || data.unitPrice is float) && data.unitPrice >= 1 && data.unitPrice <= 1000000
         && (data.totalPrice is int || data.totalPrice is float) && data.totalPrice == data.unitPrice * data.quantity
         && data.size in ['standard', 'deluxe', 'grand']
         && data.vaseAdded is bool
@@ -129,7 +129,7 @@ service cloud.firestore {
         && isValidId(data.flowerId)
         && isValidStr(data.title, 1, 80)
         && isValidStr(data.origin, 1, 80)
-        && (data.price is int || data.price is float) && data.price >= 1 && data.price <= 5000
+        && (data.price is int || data.price is float) && data.price >= 1 && data.price <= 500000
         && isValidImagePreset(data.imagePreset)
         && data.createdAt is timestamp;
     }
@@ -151,7 +151,7 @@ service cloud.firestore {
         && data.cadence in ['weekly', 'biweekly', 'monthly']
         && data.size in ['standard', 'deluxe', 'grand']
         && data.palettePreference in ['seasonal', 'neutral', 'bright', 'pastel']
-        && (data.pricePerDelivery is int || data.pricePerDelivery is float) && data.pricePerDelivery >= 1 && data.pricePerDelivery <= 5000
+        && (data.pricePerDelivery is int || data.pricePerDelivery is float) && data.pricePerDelivery >= 1 && data.pricePerDelivery <= 500000
         && isValidStr(data.nextDeliveryDate, 8, 20)
         && isValidStr(data.deliveryAddress, 4, 240)
         && data.status in ['active', 'paused', 'cancelled']

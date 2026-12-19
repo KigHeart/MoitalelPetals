@@ -153,7 +153,6 @@ interface AccountViewProps {
   currency: CurrencyCode;
   favorites: FavoriteFlower[];
   orderCount: number;
-  onChangeCurrency: (code: CurrencyCode) => void;
   onSignIn: () => Promise<void>;
   onSignOut: () => Promise<void>;
   onSaveProfile: (patch: { displayName: string; shopName: string; location: string }) => Promise<void>;
@@ -168,7 +167,6 @@ export const AccountView: React.FC<AccountViewProps> = ({
   currency,
   favorites,
   orderCount,
-  onChangeCurrency,
   onSignIn,
   onSignOut,
   onSaveProfile,
@@ -292,23 +290,6 @@ export const AccountView: React.FC<AccountViewProps> = ({
                 placeholder="e.g., Westlands, Nairobi"
                 className="w-full h-11 px-3 rounded-lg border border-[#D4DAD0] bg-[#F8F9F7] text-sm focus:bg-white focus:border-[#1F4432] focus:outline-none"
               />
-            </div>
-            <div>
-              <p className="text-xs font-medium text-[#161B17] mb-2">Preferred currency</p>
-              <div className="inline-flex items-center p-1 rounded-lg bg-[#ECEFE9]">
-                {(['USD', 'KES'] as CurrencyCode[]).map((code) => (
-                  <button
-                    key={code}
-                    type="button"
-                    onClick={() => onChangeCurrency(code)}
-                    className={`px-3.5 py-1.5 text-xs font-medium rounded-md cursor-pointer ${
-                      currency === code ? 'bg-white text-[#161B17] shadow-xs' : 'text-[#5A635B]'
-                    }`}
-                  >
-                    {code === 'USD' ? 'USD ($)' : 'KES (KSh)'}
-                  </button>
-                ))}
-              </div>
             </div>
             {savedNotice && <p className="text-xs text-[#1F4432]">{savedNotice}</p>}
             <button

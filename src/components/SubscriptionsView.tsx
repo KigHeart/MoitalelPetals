@@ -61,9 +61,8 @@ export const SubscriptionsView: React.FC<SubscriptionsViewProps> = ({
 
   const plan = SUBSCRIPTION_PLANS.find((p) => p.id === selectedPlanId) || SUBSCRIPTION_PLANS[0];
   const cadenceInfo = CADENCE_OPTIONS.find((c) => c.id === cadence)!;
-  const pricePerDelivery = Math.round(
-    plan.basePrice * SIZE_MULTIPLIERS[size].factor * cadenceInfo.factor
-  );
+  const pricePerDelivery =
+    Math.round((plan.basePrice * SIZE_MULTIPLIERS[size].factor * cadenceInfo.factor) / 50) * 50;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

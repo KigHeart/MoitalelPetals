@@ -9,43 +9,186 @@ import type {
   SubscriptionCadence,
 } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/hero_moitalel_bouquet_1797682811391.jpg';
+export const HERO_IMAGE = '/src/assets/images/fresh_kenyan_roses_mix_1797689296977.jpg';
 
 export const IMAGE_PRESETS = [
   {
-    label: 'Highland Garden Roses',
+    label: 'Mixed Roses, Lilies & Delphinium',
+    url: '/src/assets/images/fresh_kenyan_roses_mix_1797689296977.jpg',
+  },
+  {
+    label: 'Kenyan Florist Wrapping Sunflowers',
+    url: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
+  },
+  {
+    label: 'Pink Lilies & Bicolor Roses',
+    url: '/src/assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg',
+  },
+  {
+    label: 'Tulips, Ranunculus & Freesia',
+    url: '/src/assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg',
+  },
+  {
+    label: 'Tropical Bird of Paradise Mix',
+    url: '/src/assets/images/fresh_tropical_bird_paradise_1797689299999.jpg',
+  },
+  {
+    label: 'Limuru Farm Dahlias & Hydrangea',
+    url: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
+  },
+  {
+    label: 'Highland Velvet Garden Roses',
     url: '/src/assets/images/bouquet_highland_roses_1797682811693.jpg',
   },
   {
-    label: 'Nairobi Meadow Stems',
-    url: '/src/assets/images/bouquet_nairobi_meadow_1797682811869.jpg',
-  },
-  {
-    label: 'White Phalaenopsis Orchid',
+    label: 'Double-Stem White Orchid',
     url: '/src/assets/images/bouquet_white_orchids_1797682812281.jpg',
   },
   {
-    label: 'Coral Peony & Lisianthus',
-    url: '/src/assets/images/bouquet_peony_coral_1797682813063.jpg',
-  },
-  {
-    label: 'Dried Savanna Protea',
+    label: 'Dried Savanna King Protea',
     url: '/src/assets/images/bouquet_dried_savanna_1797682813253.jpg',
   },
 ] as const;
 
+// All prices are native Kenyan Shillings (KSh)
 export const STUDIO_CATALOG: FlowerListing[] = [
+  {
+    id: 'moitalel_mixed_kenyan_roses',
+    sellerId: 'moitalel_studio',
+    sellerName: 'Moitalel Studio',
+    origin: 'Naivasha & Limuru, KE',
+    title: 'Roses, Lilies & Delphinium Mix',
+    description:
+      'Our everyday florist table favorite: vibrant peach and crimson Kenyan roses paired with fragrant white asiatic lilies, cobalt blue delphinium, purple statice, baby’s breath, and crisp eucalyptus wrapped in brown kraft paper.',
+    category: 'bouquets',
+    occasion: 'birthday',
+    price: 2450,
+    stemCount: 20,
+    freshnessDays: 12,
+    stock: 28,
+    deliveryWindow: 'Same-day · 2–5 hrs',
+    imagePreset: '/src/assets/images/fresh_kenyan_roses_mix_1797689296977.jpg',
+    status: 'active',
+    isStudioHouse: true,
+    stems: ['Peach & Crimson Roses', 'White Asiatic Lilies', 'Blue Delphinium', 'Purple Statice', 'Baby’s Breath'],
+    careTip: 'Remove lower foliage before placing in cool water and trim stems every two days.',
+  },
+  {
+    id: 'moitalel_sunflower_eucalyptus',
+    sellerId: 'moitalel_studio',
+    sellerName: 'Moitalel Studio',
+    origin: 'Rongai & Naivasha, KE',
+    title: 'Golden Sunflowers & Alstroemeria',
+    description:
+      'Bright morning sunflowers hand-tied with creamy white chrysanthemums, golden solidago, lilac alstroemeria lilies, and silver eucalyptus in crinkled kraft paper and sisal twine.',
+    category: 'wildflowers',
+    occasion: 'everyday',
+    price: 1950,
+    stemCount: 16,
+    freshnessDays: 11,
+    stock: 32,
+    deliveryWindow: 'Same-day · 2–5 hrs',
+    imagePreset: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
+    status: 'active',
+    isStudioHouse: true,
+    stems: ['Golden Sunflowers', 'White Chrysanthemums', 'Yellow Solidago', 'Lilac Alstroemeria', 'Silver Eucalyptus'],
+    careTip: 'Sunflowers drink plenty of water—top up the vase daily to keep heads upright.',
+  },
+  {
+    id: 'moitalel_pink_lily_roses',
+    sellerId: 'moitalel_studio',
+    sellerName: 'Moitalel Studio',
+    origin: 'Tigoni & Kiambu, KE',
+    title: 'Pink Oriental Lily & Bicolor Roses',
+    description:
+      'Classic celebration wrap combining fragrant pink oriental lilies (with extra buds still opening), blush-tipped ivory roses, airy clouds of baby’s breath, and glossy salal greenery in sage paper.',
+    category: 'bouquets',
+    occasion: 'anniversary',
+    price: 2850,
+    stemCount: 18,
+    freshnessDays: 12,
+    stock: 20,
+    deliveryWindow: 'Same-day · 2–4 hrs',
+    imagePreset: '/src/assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg',
+    status: 'active',
+    isStudioHouse: true,
+    stems: ['Pink Oriental Lilies', 'Blush-Tipped Ivory Roses', 'White Gypsophila', 'Salal & Eucalyptus'],
+    careTip: 'Snip lily anthers gently as buds open to prevent pollen marks and extend bloom life.',
+  },
+  {
+    id: 'moitalel_tulip_ranunculus',
+    sellerId: 'moitalel_studio',
+    sellerName: 'Moitalel Studio',
+    origin: 'Nanyuki Slopes, KE',
+    title: 'Tulips, Ranunculus & Freesia',
+    description:
+      'A lively kitchen-table pairing of coral and butter-yellow tulips, ruffled blush ranunculus, sweet-scented lavender freesia, and delicate white waxflower ready for a clear glass pitcher.',
+    category: 'letterbox',
+    occasion: 'home',
+    price: 3100,
+    stemCount: 19,
+    freshnessDays: 9,
+    stock: 16,
+    deliveryWindow: 'Same-day · 3–6 hrs',
+    imagePreset: '/src/assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg',
+    status: 'active',
+    isStudioHouse: true,
+    stems: ['Coral & Yellow Tulips', 'Blush Ranunculus', 'Lavender Freesia', 'White Waxflower'],
+    careTip: 'Use shallow cool water—tulips continue growing gently toward morning window light.',
+  },
+  {
+    id: 'moitalel_tropical_paradise',
+    sellerId: 'moitalel_studio',
+    sellerName: 'Moitalel Studio',
+    origin: 'Kilifi & Mombasa, KE',
+    title: 'Coastal Bird of Paradise Mix',
+    description:
+      'Bold East African coastal blooms: orange bird of paradise, glossy crimson anthurium, pink torch ginger, fresh white dendrobium orchids, and sculpted monstera leaves bound in sisal cord.',
+    category: 'bouquets',
+    occasion: 'wedding',
+    price: 3350,
+    stemCount: 14,
+    freshnessDays: 16,
+    stock: 14,
+    deliveryWindow: 'Next-morning courier',
+    imagePreset: '/src/assets/images/fresh_tropical_bird_paradise_1797689299999.jpg',
+    status: 'active',
+    isStudioHouse: true,
+    stems: ['Bird of Paradise', 'Crimson Anthurium', 'Pink Torch Ginger', 'White Dendrobium Orchids', 'Monstera'],
+    careTip: 'Mist leaves lightly every few mornings and keep in warm, bright shade.',
+  },
+  {
+    id: 'moitalel_market_dahlias',
+    sellerId: 'moitalel_studio',
+    sellerName: 'Moitalel Studio',
+    origin: 'Limuru Ridge, KE',
+    title: 'Limuru Farm Dahlias & Hydrangea',
+    description:
+      'Harvested fresh into morning buckets: deep burgundy and peach dahlias, magenta zinnias, soft blue hydrangeas, golden snapdragons, and maidenhair fern fronds.',
+    category: 'wildflowers',
+    occasion: 'birthday',
+    price: 2600,
+    stemCount: 22,
+    freshnessDays: 10,
+    stock: 22,
+    deliveryWindow: 'Same-day · 2–5 hrs',
+    imagePreset: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
+    status: 'active',
+    isStudioHouse: true,
+    stems: ['Burgundy & Peach Dahlias', 'Magenta Zinnias', 'Blue Hydrangea', 'Golden Snapdragons', 'Fresh Ferns'],
+    careTip: 'Hydrangeas absorb moisture through petals—give stems a fresh slanted cut every 48 hours.',
+  },
   {
     id: 'moitalel_highland_roses',
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
-    origin: 'Naivasha Highlands, KE',
-    title: 'Highland Velvet Roses',
+    origin: 'Lake Naivasha, KE',
+    title: 'Highland Velvet Garden Roses',
     description:
-      'Cut before dawn in Lake Naivasha and hand-tied with unbleached linen. A balanced composition of ivory garden roses, soft blush buds, and deep wine velvet blooms framed in eucalyptus.',
+      'Cut before dawn in Lake Naivasha and hand-tied with unbleached linen. Ivory garden roses, soft blush buds, and deep wine velvet blooms framed in eucalyptus.',
     category: 'roses',
     occasion: 'anniversary',
-    price: 58,
+    price: 2850,
     stemCount: 22,
     freshnessDays: 12,
     stock: 24,
@@ -57,37 +200,16 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     careTip: 'Trim stems diagonally by 2 cm and refresh cool water every second morning.',
   },
   {
-    id: 'moitalel_nairobi_meadow',
-    sellerId: 'moitalel_studio',
-    sellerName: 'Moitalel Studio',
-    origin: 'Limuru Ridge, KE',
-    title: 'Limuru Morning Meadow',
-    description:
-      'Inspired by airy Japanese market stems. White cosmos, lavender scabiosa, chartreuse hypericum berries, and silvery olive sprigs arranged loosely for generous movement and natural light.',
-    category: 'wildflowers',
-    occasion: 'everyday',
-    price: 44,
-    stemCount: 18,
-    freshnessDays: 10,
-    stock: 30,
-    deliveryWindow: 'Same-day · 3–6 hrs',
-    imagePreset: '/src/assets/images/bouquet_nairobi_meadow_1797682811869.jpg',
-    status: 'active',
-    isStudioHouse: true,
-    stems: ['White Cosmos', 'Lavender Scabiosa', 'Green Hypericum', 'Olive Foliage'],
-    careTip: 'Strip leaves below the waterline and keep away from ripening fruit.',
-  },
-  {
     id: 'moitalel_white_orchid',
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Kiambu Conservatory, KE',
     title: 'Double-Stem White Orchid',
     description:
-      'Sculptural white phalaenopsis orchids potted in a matte charcoal stoneware vessel with preserved moss. Designed to thrive indoors for months with minimal watering.',
+      'Sculptural white phalaenopsis orchids potted in a matte charcoal stoneware vessel with preserved moss. Thrives indoors for months with minimal watering.',
     category: 'orchids',
     occasion: 'home',
-    price: 76,
+    price: 4250,
     stemCount: 2,
     freshnessDays: 90,
     stock: 11,
@@ -99,37 +221,16 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     careTip: 'Place in bright indirect light and water sparingly once every 7 to 10 days.',
   },
   {
-    id: 'moitalel_coral_peony',
-    sellerId: 'moitalel_studio',
-    sellerName: 'Moitalel Studio',
-    origin: 'Nanyuki Slopes, KE',
-    title: 'Coral Charm & Lisianthus',
-    description:
-      'Sun-warmed coral charm peonies paired with ruffled apricot lisianthus and cool eucalyptus. Blooms arrive partially closed so you can watch every petal open over the week.',
-    category: 'bouquets',
-    occasion: 'birthday',
-    price: 68,
-    stemCount: 16,
-    freshnessDays: 9,
-    stock: 9,
-    deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: '/src/assets/images/bouquet_peony_coral_1797682813063.jpg',
-    status: 'active',
-    isStudioHouse: true,
-    stems: ['Coral Charm Peony', 'Apricot Lisianthus', 'Blue Gum Eucalyptus'],
-    careTip: 'Add flower food immediately and place in a cool spot away from direct sun.',
-  },
-  {
     id: 'moitalel_savanna_dried',
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Laikipia Plateau, KE',
     title: 'Savanna King Protea',
     description:
-      'An enduring sculptural arrangement combining air-dried king protea, bleached ruscus, golden wheat, lotus pods, and silver eucalyptus. Built to hold its silhouette all year.',
+      'An enduring sculptural arrangement combining air-dried king protea, bleached ruscus, golden wheat, lotus pods, and silver eucalyptus. Holds its silhouette all year.',
     category: 'dried',
     occasion: 'home',
-    price: 62,
+    price: 3250,
     stemCount: 20,
     freshnessDays: 365,
     stock: 19,
@@ -140,27 +241,6 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     stems: ['Dried King Protea', 'Bleached Ruscus', 'Golden Wheat', 'Lotus Pods'],
     careTip: 'No water needed. Dust lightly with a dry brush every few weeks.',
   },
-  {
-    id: 'moitalel_letterbox_seasonal',
-    sellerId: 'moitalel_studio',
-    sellerName: 'Moitalel Studio',
-    origin: 'Tigoni & Naivasha, KE',
-    title: 'The Letterbox Edit',
-    description:
-      'Packed flat in recyclable botanical sleeves to glide straight through any door or reception desk—no one needs to be home to receive fresh stems.',
-    category: 'letterbox',
-    occasion: 'everyday',
-    price: 38,
-    stemCount: 14,
-    freshnessDays: 11,
-    stock: 35,
-    deliveryWindow: 'Tracked next-day post',
-    imagePreset: '/src/assets/images/hero_moitalel_bouquet_1797682811391.jpg',
-    status: 'active',
-    isStudioHouse: true,
-    stems: ['Cream Garden Rose', 'Blush Ranunculus', 'White Delphinium', 'Eucalyptus Sprigs'],
-    careTip: 'Hydrate in lukewarm water for 3 hours after unboxing to revive every stem.',
-  },
 ];
 
 export const GROWER_PROFILES: GrowerProfile[] = [
@@ -170,11 +250,11 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     region: 'Lake Naivasha',
     country: 'Kenya',
     elevation: '1,920 m',
-    specialty: 'Scented garden roses & spray blooms',
+    specialty: 'Mixed roses, lilies & delphinium bunches',
     story:
-      'Family-run greenhouses fed by rainwater catchment and highland morning mist. Stems are graded, hydrated, and bundled within four hours of harvest.',
+      'Family-run greenhouses fed by rainwater catchment and highland morning mist. Stems are graded, hydrated, and bundled in kraft wraps within four hours of harvest.',
     harvestSchedule: 'Daily · 05:00 EAT',
-    image: '/src/assets/images/bouquet_highland_roses_1797682811693.jpg',
+    image: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
     featuredCategory: 'roses',
   },
   {
@@ -183,25 +263,25 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     region: 'Limuru Ridge',
     country: 'Kenya',
     elevation: '2,250 m',
-    specialty: 'Seasonal field wildflowers & foliage',
+    specialty: 'Dahlias, hydrangeas, zinnias & seasonal market stems',
     story:
-      'Twelve smallholder women growers rotating open-field cosmos, scabiosa, and olive branches across volcanic red soil for airy market bunches.',
+      'Twelve smallholder Kenyan growers rotating open-field dahlias, snapdragons, sunflowers, and olive branches across volcanic red soil for lively farm-gate buckets.',
     harvestSchedule: 'Mon / Wed / Fri',
-    image: '/src/assets/images/bouquet_nairobi_meadow_1797682811869.jpg',
+    image: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
     featuredCategory: 'wildflowers',
   },
   {
-    id: 'grower_laikipia',
-    name: 'Rift Botanical Studio',
-    region: 'Laikipia Plateau',
+    id: 'grower_kilifi',
+    name: 'Pwani Tropical Gardens',
+    region: 'Kilifi Coast',
     country: 'Kenya',
-    elevation: '1,780 m',
-    specialty: 'Sun-dried protea & architectural stems',
+    elevation: '45 m',
+    specialty: 'Bird of paradise, torch ginger, anthurium & orchids',
     story:
-      'Zero-waste drying barns preserve surplus seasonal harvests alongside wild wheat and king protea for lasting interior arrangements.',
-    harvestSchedule: 'Weekly curated batches',
-    image: '/src/assets/images/bouquet_dried_savanna_1797682813253.jpg',
-    featuredCategory: 'dried',
+      'Shade-grown coastal blooms nurtured under coconut palms and ocean breeze, harvested crisp for bold event statements and long-lasting home arrangements.',
+    harvestSchedule: 'Tue / Thu / Sat',
+    image: '/src/assets/images/fresh_tropical_bird_paradise_1797689299999.jpg',
+    featuredCategory: 'bouquets',
   },
 ];
 
@@ -231,7 +311,9 @@ export const SIZE_MULTIPLIERS: Record<BouquetSize, { label: string; stemsNote: s
   grand: { label: 'Grand', stemsNote: 'Double sculptural volume', factor: 1.75 },
 };
 
-export const VASE_ADDON_PRICE = 18;
+export const VASE_ADDON_PRICE = 900;
+export const FREE_DELIVERY_THRESHOLD = 3500;
+export const DELIVERY_FEE = 300;
 
 export const SUBSCRIPTION_PLANS: {
   id: string;
@@ -245,28 +327,28 @@ export const SUBSCRIPTION_PLANS: {
     id: 'sub_letterbox',
     name: 'The Letterbox Ritual',
     description:
-      'Fresh seasonal stems packed flat to arrive through your door—complete with an illustrated arranging note.',
-    basePrice: 36,
+      'Rotating sunflowers, tulips, chrysanthemums, and seasonal filler stems packed flat for easy delivery.',
+    basePrice: 1800,
     highlight: 'Best for apartments & gifting',
-    image: '/src/assets/images/bouquet_nairobi_meadow_1797682811869.jpg',
+    image: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
   },
   {
     id: 'sub_growers',
     name: 'Highland Grower’s Choice',
     description:
-      'Our rarest cut garden roses, peonies, and lisianthus chosen directly at dawn by partner farms.',
-    basePrice: 52,
+      'Dawn-harvested combinations of pink lilies, bicolor roses, ranunculus, and baby’s breath straight from partner farms.',
+    basePrice: 2600,
     highlight: 'Most popular household plan',
-    image: '/src/assets/images/bouquet_highland_roses_1797682811693.jpg',
+    image: '/src/assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg',
   },
   {
-    id: 'sub_dried',
-    name: 'Sculptural Studio Rotation',
+    id: 'sub_market',
+    name: 'Market Bucket Rotation',
     description:
-      'Rotating sculptural orchids, branches, and enduring dried arrangements tailored for calm interiors and offices.',
-    basePrice: 64,
+      'Generous mixed farm buckets of dahlias, hydrangeas, tropical foliage, and bold seasonal stems for homes and studios.',
+    basePrice: 3350,
     highlight: 'Ideal for studios & hospitality',
-    image: '/src/assets/images/bouquet_dried_savanna_1797682813253.jpg',
+    image: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
   },
 ];
 
@@ -283,17 +365,12 @@ export const PALETTE_OPTIONS: { id: PalettePreference; label: string; note: stri
   { id: 'bright', label: 'Coral & Sun', note: 'Warm vibrant statement' },
 ];
 
-const USD_TO_KES = 129;
-
-export function formatMoney(usdAmount: number, currency: CurrencyCode): string {
-  if (currency === 'KES') {
-    const kes = Math.round((usdAmount * USD_TO_KES) / 50) * 50;
-    return `KSh ${kes.toLocaleString('en-KE')}`;
-  }
-  return `$${usdAmount.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}`;
+export function formatMoney(kesAmount: number, _currency?: CurrencyCode): string {
+  const rounded = Math.round(kesAmount);
+  return `KSh ${rounded.toLocaleString('en-KE')}`;
 }
 
 export function computeBouquetPrice(basePrice: number, size: BouquetSize, vaseAdded: boolean): number {
-  const multiplied = Math.round(basePrice * SIZE_MULTIPLIERS[size].factor);
+  const multiplied = Math.round((basePrice * SIZE_MULTIPLIERS[size].factor) / 50) * 50;
   return multiplied + (vaseAdded ? VASE_ADDON_PRICE : 0);
 }

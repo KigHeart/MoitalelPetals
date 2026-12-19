@@ -61,20 +61,12 @@ function makeSafeId(prefix: string): string {
   return `${prefix}_${Date.now()}_${rand}`.replace(/[^a-zA-Z0-9_-]/g, '');
 }
 
-const CART_STORAGE_KEY = 'moitalel_flowers_bag_v1';
-const CURRENCY_STORAGE_KEY = 'moitalel_flowers_currency_v1';
+const CART_STORAGE_KEY = 'moitalel_flowers_bag_ksh_v2';
 
 export default function App() {
   const [activeView, setActiveView] = useState<AppView>('shop');
   const [initialShopCategory, setInitialShopCategory] = useState<'all' | FlowerCategory>('all');
-  const [currency, setCurrency] = useState<CurrencyCode>(() => {
-    try {
-      const saved = localStorage.getItem(CURRENCY_STORAGE_KEY);
-      return saved === 'KES' ? 'KES' : 'USD';
-    } catch {
-      return 'USD';
-    }
-  });
+  const currency: CurrencyCode = 'KES';
 
   const [authReady, setAuthReady] = useState(false);
   const [user, setUser] = useState<User | null>(null);
@@ -117,11 +109,11 @@ export default function App() {
 
   useEffect(() => {
     try {
-      localStorage.setItem(CURRENCY_STORAGE_KEY, currency);
+      localStorage.removeItem('moitalel_flowers_currency_v1');
     } catch {
       // ignore
     }
-  }, [currency]);
+  }, []);
 
   // Listen to Firebase Auth state
   useEffect(() => {
@@ -683,7 +675,6 @@ export default function App() {
             listings={combinedListings}
             loadingListings={loadingListings}
             currency={currency}
-            onChangeCurrency={setCurrency}
             favoriteIds={favoriteIds}
             onToggleFavorite={handleToggleFavorite}
             onSelectFlower={setSelectedFlower}
@@ -753,7 +744,6 @@ export default function App() {
             currency={currency}
             favorites={favorites}
             orderCount={buyerOrders.length}
-            onChangeCurrency={setCurrency}
             onSignIn={handleSignIn}
             onSignOut={handleSignOut}
             onSaveProfile={handleSaveProfile}
