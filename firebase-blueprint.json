@@ -1,0 +1,421 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Private buyer and seller profile stored strictly per authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "email": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120
+        },
+        "shopName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 80
+        },
+        "location": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 80
+        },
+        "role": {
+          "type": "string",
+          "enum": ["buyer", "seller"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "email", "shopName", "location", "role", "createdAt", "updatedAt"]
+    },
+    "FlowerListing": {
+      "title": "Flower Listing",
+      "description": "Publicly browseable flower arrangement or stem bunch offered by a verified grower or florist.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sellerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sellerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 500
+        },
+        "category": {
+          "type": "string",
+          "enum": ["bouquets", "roses", "wildflowers", "orchids", "dried", "letterbox"]
+        },
+        "occasion": {
+          "type": "string",
+          "enum": ["everyday", "birthday", "anniversary", "sympathy", "wedding", "home"]
+        },
+        "price": {
+          "type": "number"
+        },
+        "stemCount": {
+          "type": "number"
+        },
+        "freshnessDays": {
+          "type": "number"
+        },
+        "stock": {
+          "type": "number"
+        },
+        "deliveryWindow": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "imagePreset": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "paused", "sold_out"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "sellerId",
+        "sellerName",
+        "origin",
+        "title",
+        "description",
+        "category",
+        "occasion",
+        "price",
+        "stemCount",
+        "freshnessDays",
+        "stock",
+        "deliveryWindow",
+        "imagePreset",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FlowerOrder": {
+      "title": "Flower Order",
+      "description": "Order connecting a buyer and a seller with delivery instructions and fulfillment status.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "buyerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "buyerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "sellerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sellerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "flowerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "flowerTitle": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "imagePreset": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "quantity": {
+          "type": "number"
+        },
+        "unitPrice": {
+          "type": "number"
+        },
+        "totalPrice": {
+          "type": "number"
+        },
+        "size": {
+          "type": "string",
+          "enum": ["standard", "deluxe", "grand"]
+        },
+        "vaseAdded": {
+          "type": "boolean"
+        },
+        "giftNote": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 280
+        },
+        "deliveryDate": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 240
+        },
+        "recipientName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "recipientPhone": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 40
+        },
+        "paymentMethod": {
+          "type": "string",
+          "enum": ["mpesa_on_delivery", "cash_on_delivery", "card_reserved"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["confirmed", "preparing", "out_for_delivery", "delivered", "cancelled"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "buyerId",
+        "buyerName",
+        "sellerId",
+        "sellerName",
+        "flowerId",
+        "flowerTitle",
+        "imagePreset",
+        "quantity",
+        "unitPrice",
+        "totalPrice",
+        "size",
+        "vaseAdded",
+        "giftNote",
+        "deliveryDate",
+        "deliveryAddress",
+        "recipientName",
+        "recipientPhone",
+        "paymentMethod",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FavoriteFlower": {
+      "title": "Favorite Flower",
+      "description": "Saved arrangement bookmarked by a signed-in user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "flowerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "price": {
+          "type": "number"
+        },
+        "imagePreset": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "flowerId", "title", "origin", "price", "imagePreset", "createdAt"]
+    },
+    "FlowerSubscription": {
+      "title": "Flower Subscription",
+      "description": "Recurring seasonal flower delivery subscription owned by a signed-in buyer.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "planName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "cadence": {
+          "type": "string",
+          "enum": ["weekly", "biweekly", "monthly"]
+        },
+        "size": {
+          "type": "string",
+          "enum": ["standard", "deluxe", "grand"]
+        },
+        "palettePreference": {
+          "type": "string",
+          "enum": ["seasonal", "neutral", "bright", "pastel"]
+        },
+        "pricePerDelivery": {
+          "type": "number"
+        },
+        "nextDeliveryDate": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 20
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 240
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "paused", "cancelled"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "planName",
+        "cadence",
+        "size",
+        "palettePreference",
+        "pricePerDelivery",
+        "nextDeliveryDate",
+        "deliveryAddress",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private buyer/seller account profile containing PII (email, location)."
+    },
+    "/flowers/{flowerId}": {
+      "schema": { "$ref": "#/entities/FlowerListing" },
+      "description": "Publicly readable marketplace flower listings created by authenticated sellers."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/FlowerOrder" },
+      "description": "Orders linking a buyer and seller with recipient contact details and fulfillment state."
+    },
+    "/favorites/{favId}": {
+      "schema": { "$ref": "#/entities/FavoriteFlower" },
+      "description": "Saved favorite bouquets strictly private to each user."
+    },
+    "/subscriptions/{subId}": {
+      "schema": { "$ref": "#/entities/FlowerSubscription" },
+      "description": "Recurring flower delivery plans private to each subscriber."
+    }
+  }
+}

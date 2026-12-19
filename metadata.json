@@ -1,0 +1,6 @@
+{
+  "name": "Moitalel Flowers",
+  "description": "Buy and sell farm-direct bouquets, highland roses, seasonal wildflowers, and recurring flower subscriptions across web, iOS, and Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

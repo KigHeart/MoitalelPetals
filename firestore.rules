@@ -1,0 +1,280 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Global hardened primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidStr(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidImagePreset(val) {
+      return val is string && val.size() >= 1 && val.size() <= 240 &&
+        (val.matches('^/src/assets/images/[a-zA-Z0-9_\\-]+\\.jpg$') || val.matches('^https://.*$'));
+    }
+
+    // Entity validators (no existing()/diff() calls inside)
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'shopName', 'location', 'role', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'shopName', 'location', 'role', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && isValidStr(data.displayName, 1, 80)
+        && isValidStr(data.email, 3, 120)
+        && isValidStr(data.shopName, 0, 80)
+        && isValidStr(data.location, 0, 80)
+        && data.role in ['buyer', 'seller']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFlowerListing(data) {
+      return data.keys().hasAll([
+          'id', 'sellerId', 'sellerName', 'origin', 'title', 'description',
+          'category', 'occasion', 'price', 'stemCount', 'freshnessDays',
+          'stock', 'deliveryWindow', 'imagePreset', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'sellerId', 'sellerName', 'origin', 'title', 'description',
+          'category', 'occasion', 'price', 'stemCount', 'freshnessDays',
+          'stock', 'deliveryWindow', 'imagePreset', 'status', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && isValidId(data.sellerId)
+        && isValidStr(data.sellerName, 1, 80)
+        && isValidStr(data.origin, 1, 80)
+        && isValidStr(data.title, 2, 80)
+        && isValidStr(data.description, 4, 500)
+        && data.category in ['bouquets', 'roses', 'wildflowers', 'orchids', 'dried', 'letterbox']
+        && data.occasion in ['everyday', 'birthday', 'anniversary', 'sympathy', 'wedding', 'home']
+        && (data.price is int || data.price is float) && data.price >= 1 && data.price <= 5000
+        && (data.stemCount is int || data.stemCount is float) && data.stemCount >= 1 && data.stemCount <= 200
+        && (data.freshnessDays is int || data.freshnessDays is float) && data.freshnessDays >= 1 && data.freshnessDays <= 365
+        && (data.stock is int || data.stock is float) && data.stock >= 0 && data.stock <= 500
+        && isValidStr(data.deliveryWindow, 2, 40)
+        && isValidImagePreset(data.imagePreset)
+        && data.status in ['active', 'paused', 'sold_out']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidOrder(data) {
+      return data.keys().hasAll([
+          'id', 'buyerId', 'buyerName', 'sellerId', 'sellerName', 'flowerId',
+          'flowerTitle', 'imagePreset', 'quantity', 'unitPrice', 'totalPrice',
+          'size', 'vaseAdded', 'giftNote', 'deliveryDate', 'deliveryAddress',
+          'recipientName', 'recipientPhone', 'paymentMethod', 'status',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'buyerId', 'buyerName', 'sellerId', 'sellerName', 'flowerId',
+          'flowerTitle', 'imagePreset', 'quantity', 'unitPrice', 'totalPrice',
+          'size', 'vaseAdded', 'giftNote', 'deliveryDate', 'deliveryAddress',
+          'recipientName', 'recipientPhone', 'paymentMethod', 'status',
+          'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && isValidId(data.buyerId)
+        && isValidStr(data.buyerName, 1, 80)
+        && isValidId(data.sellerId)
+        && isValidStr(data.sellerName, 1, 80)
+        && isValidId(data.flowerId)
+        && isValidStr(data.flowerTitle, 2, 80)
+        && isValidImagePreset(data.imagePreset)
+        && data.quantity is int && data.quantity >= 1 && data.quantity <= 50
+        && (data.unitPrice is int || data.unitPrice is float) && data.unitPrice >= 1 && data.unitPrice <= 10000
+        && (data.totalPrice is int || data.totalPrice is float) && data.totalPrice == data.unitPrice * data.quantity
+        && data.size in ['standard', 'deluxe', 'grand']
+        && data.vaseAdded is bool
+        && isValidStr(data.giftNote, 0, 280)
+        && isValidStr(data.deliveryDate, 8, 20)
+        && isValidStr(data.deliveryAddress, 4, 240)
+        && isValidStr(data.recipientName, 1, 80)
+        && isValidStr(data.recipientPhone, 4, 40)
+        && data.paymentMethod in ['mpesa_on_delivery', 'cash_on_delivery', 'card_reserved']
+        && data.status in ['confirmed', 'preparing', 'out_for_delivery', 'delivered', 'cancelled']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFavorite(data) {
+      return data.keys().hasAll(['userId', 'flowerId', 'title', 'origin', 'price', 'imagePreset', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'flowerId', 'title', 'origin', 'price', 'imagePreset', 'createdAt'])
+        && isValidId(data.userId)
+        && data.userId == request.auth.uid
+        && isValidId(data.flowerId)
+        && isValidStr(data.title, 1, 80)
+        && isValidStr(data.origin, 1, 80)
+        && (data.price is int || data.price is float) && data.price >= 1 && data.price <= 5000
+        && isValidImagePreset(data.imagePreset)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidSubscription(data) {
+      return data.keys().hasAll([
+          'id', 'userId', 'planName', 'cadence', 'size', 'palettePreference',
+          'pricePerDelivery', 'nextDeliveryDate', 'deliveryAddress', 'status',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'userId', 'planName', 'cadence', 'size', 'palettePreference',
+          'pricePerDelivery', 'nextDeliveryDate', 'deliveryAddress', 'status',
+          'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && isValidId(data.userId)
+        && isValidStr(data.planName, 2, 80)
+        && data.cadence in ['weekly', 'biweekly', 'monthly']
+        && data.size in ['standard', 'deluxe', 'grand']
+        && data.palettePreference in ['seasonal', 'neutral', 'bright', 'pastel']
+        && (data.pricePerDelivery is int || data.pricePerDelivery is float) && data.pricePerDelivery >= 1 && data.pricePerDelivery <= 5000
+        && isValidStr(data.nextDeliveryDate, 8, 20)
+        && isValidStr(data.deliveryAddress, 4, 240)
+        && data.status in ['active', 'paused', 'cancelled']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // 1. Private User Profiles (PII strictly owner-only)
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow create: if isVerified() && isValidId(userId) && request.auth.uid == userId
+        && isValidUserProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified() && isValidId(userId) && request.auth.uid == userId
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'shopName', 'location', 'role', 'updatedAt']);
+    }
+
+    // 2. Public Flower Listings (verified sellers own mutations)
+    match /flowers/{flowerId} {
+      allow get: if isValidId(flowerId) && (
+        existing().status in ['active', 'sold_out']
+        || (isSignedIn() && existing().sellerId == request.auth.uid)
+      );
+      allow list: if existing().status in ['active', 'sold_out']
+        || (isSignedIn() && existing().sellerId == request.auth.uid);
+      allow create: if isVerified() && isValidId(flowerId)
+        && isValidFlowerListing(incoming())
+        && incoming().id == flowerId
+        && incoming().sellerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified() && isValidId(flowerId)
+        && isValidFlowerListing(incoming())
+        && existing().sellerId == request.auth.uid
+        && incoming().id == existing().id
+        && incoming().sellerId == existing().sellerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+          || incoming().diff(existing()).affectedKeys().hasOnly(['price', 'stock', 'status', 'deliveryWindow', 'updatedAt'])
+          || incoming().diff(existing()).affectedKeys().hasOnly(['title', 'description', 'origin', 'category', 'occasion', 'stemCount', 'freshnessDays', 'imagePreset', 'updatedAt'])
+        );
+      allow delete: if isVerified() && isValidId(flowerId) && existing().sellerId == request.auth.uid;
+    }
+
+    // 3. Orders (PII strictly restricted to buyer or seller)
+    match /orders/{orderId} {
+      allow get: if isSignedIn() && isValidId(orderId) && (
+        existing().buyerId == request.auth.uid || existing().sellerId == request.auth.uid
+      );
+      allow list: if isSignedIn() && (
+        existing().buyerId == request.auth.uid || existing().sellerId == request.auth.uid
+      );
+      allow create: if isVerified() && isValidId(orderId)
+        && isValidOrder(incoming())
+        && incoming().id == orderId
+        && incoming().buyerId == request.auth.uid
+        && incoming().status == 'confirmed'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified() && isValidId(orderId)
+        && isValidOrder(incoming())
+        && existing().status != 'delivered'
+        && existing().status != 'cancelled'
+        && incoming().id == existing().id
+        && incoming().buyerId == existing().buyerId
+        && incoming().sellerId == existing().sellerId
+        && incoming().flowerId == existing().flowerId
+        && incoming().quantity == existing().quantity
+        && incoming().unitPrice == existing().unitPrice
+        && incoming().totalPrice == existing().totalPrice
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+        && (
+          // Action: Buyer cancels before preparation
+          (existing().buyerId == request.auth.uid && existing().status == 'confirmed' && incoming().status == 'cancelled')
+          // Action: Seller advances fulfillment state sequentially
+          || (existing().sellerId == request.auth.uid && (
+            (existing().status == 'confirmed' && incoming().status == 'preparing')
+            || (existing().status == 'preparing' && incoming().status == 'out_for_delivery')
+            || (existing().status == 'out_for_delivery' && incoming().status == 'delivered')
+          ))
+        );
+    }
+
+    // 4. Favorites (strictly private per user)
+    match /favorites/{favId} {
+      allow get: if isSignedIn() && isValidId(favId) && existing().userId == request.auth.uid;
+      allow list: if isSignedIn() && existing().userId == request.auth.uid;
+      allow create: if isVerified() && isValidId(favId)
+        && isValidFavorite(incoming())
+        && incoming().createdAt == request.time;
+      allow delete: if isVerified() && isValidId(favId) && existing().userId == request.auth.uid;
+    }
+
+    // 5. Subscriptions (strictly private per subscriber)
+    match /subscriptions/{subId} {
+      allow get: if isSignedIn() && isValidId(subId) && existing().userId == request.auth.uid;
+      allow list: if isSignedIn() && existing().userId == request.auth.uid;
+      allow create: if isVerified() && isValidId(subId)
+        && isValidSubscription(incoming())
+        && incoming().id == subId
+        && incoming().userId == request.auth.uid
+        && incoming().status == 'active'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified() && isValidId(subId)
+        && isValidSubscription(incoming())
+        && existing().userId == request.auth.uid
+        && existing().status != 'cancelled'
+        && incoming().id == existing().id
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']);
+    }
+  }
+}
