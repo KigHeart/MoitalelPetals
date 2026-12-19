@@ -356,20 +356,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     featuredCategory: 'wildflowers',
     website: 'https://cenaclekenya.co.ke/',
   },
-  {
-    id: 'aquila_flower_farm',
-    name: 'Aquila Flower Farm',
-    region: 'South Lake Road, Naivasha',
-    country: 'Kenya',
-    elevation: 'About 2,000 m',
-    specialty: 'Export roses and fillers',
-    story:
-      'Aquila states that its Naivasha operation grows roses and fillers across 32 hectares of greenhouses, with production supplying markets in Europe, South Africa, Australia, the Middle East and Japan.',
-    harvestSchedule: 'Contact farm for availability',
-    image: 'https://www.aquilaflowers.com/',
-    featuredCategory: 'roses',
-    website: 'https://www.aquilaflowers.com/',
-  },
+
 ];
 
 export const CATEGORY_OPTIONS: { id: 'all' | FlowerCategory; label: string }[] = [
