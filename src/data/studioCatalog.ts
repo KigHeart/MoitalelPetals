@@ -9,44 +9,128 @@ import type {
   SubscriptionCadence,
 } from '../types';
 
-export const HERO_IMAGE = new URL('../assets/images/hero_moitalel_bouquet_1797682811391.jpg', import.meta.url).href;
+export const HERO_IMAGE = new URL('../assets/images/whatsapp_10.jpeg', import.meta.url).href;
 
 export const IMAGE_PRESETS = [
   {
-    label: 'Mixed Roses, Lilies & Delphinium',
-    url: new URL('../assets/images/fresh_kenyan_roses_mix_1797689296977.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 06',
+    url: new URL('../assets/images/whatsapp_06.jpeg', import.meta.url).href,
   },
   {
     label: 'Kenyan Florist Wrapping Sunflowers',
-    url: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
+    url: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink Lilies & Bicolor Roses',
-    url: new URL('../assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 08',
+    url: new URL('../assets/images/whatsapp_08.jpeg', import.meta.url).href,
   },
   {
-    label: 'Tulips, Ranunculus & Freesia',
-    url: new URL('../assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 07',
+    url: new URL('../assets/images/whatsapp_07.jpeg', import.meta.url).href,
   },
   {
-    label: 'Tropical Bird of Paradise Mix',
-    url: new URL('../assets/images/fresh_tropical_bird_paradise_1797689299999.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 09',
+    url: new URL('../assets/images/whatsapp_09.jpeg', import.meta.url).href,
   },
   {
     label: 'Limuru Farm Dahlias & Hydrangea',
-    url: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
+    url: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
   },
   {
-    label: 'Highland Velvet Garden Roses',
-    url: new URL('../assets/images/bouquet_highland_roses_1797682811693.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 02',
+    url: new URL('../assets/images/whatsapp_02.jpeg', import.meta.url).href,
   },
   {
-    label: 'Double-Stem White Orchid',
-    url: new URL('../assets/images/bouquet_white_orchids_1797682812281.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 05',
+    url: new URL('../assets/images/whatsapp_05.jpeg', import.meta.url).href,
   },
   {
-    label: 'Dried Savanna King Protea',
-    url: new URL('../assets/images/bouquet_dried_savanna_1797682813253.jpg', import.meta.url).href,
+    label: 'WhatsApp flower photo 01',
+    url: new URL('../assets/images/whatsapp_01.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 10',
+    url: new URL('../assets/images/whatsapp_10.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 11',
+    url: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 12',
+    url: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 13',
+    url: new URL('../assets/images/whatsapp_13.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 14',
+    url: new URL('../assets/images/whatsapp_14.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 15',
+    url: new URL('../assets/images/whatsapp_15.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 16',
+    url: new URL('../assets/images/whatsapp_16.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 17',
+    url: new URL('../assets/images/whatsapp_17.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 18',
+    url: new URL('../assets/images/whatsapp_18.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 19',
+    url: new URL('../assets/images/whatsapp_19.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 20',
+    url: new URL('../assets/images/whatsapp_20.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 21',
+    url: new URL('../assets/images/whatsapp_21.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 22',
+    url: new URL('../assets/images/whatsapp_22.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 23',
+    url: new URL('../assets/images/whatsapp_23.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 24',
+    url: new URL('../assets/images/whatsapp_24.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 25',
+    url: new URL('../assets/images/whatsapp_25.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 26',
+    url: new URL('../assets/images/whatsapp_26.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 27',
+    url: new URL('../assets/images/whatsapp_27.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 28',
+    url: new URL('../assets/images/whatsapp_28.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 29',
+    url: new URL('../assets/images/whatsapp_29.jpeg', import.meta.url).href,
+  },
+  {
+    label: 'WhatsApp flower photo 30',
+    url: new URL('../assets/images/whatsapp_30.jpeg', import.meta.url).href,
   },
 ] as const;
 
@@ -67,7 +151,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 12,
     stock: 28,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: new URL('../assets/images/fresh_kenyan_roses_mix_1797689296977.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_06.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Peach & Crimson Roses', 'White Asiatic Lilies', 'Blue Delphinium', 'Purple Statice', 'Baby’s Breath'],
@@ -88,7 +172,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 11,
     stock: 32,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Golden Sunflowers', 'White Chrysanthemums', 'Yellow Solidago', 'Lilac Alstroemeria', 'Silver Eucalyptus'],
@@ -109,7 +193,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 12,
     stock: 20,
     deliveryWindow: 'Same-day · 2–4 hrs',
-    imagePreset: new URL('../assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_08.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Pink Oriental Lilies', 'Blush-Tipped Ivory Roses', 'White Gypsophila', 'Salal & Eucalyptus'],
@@ -130,7 +214,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 9,
     stock: 16,
     deliveryWindow: 'Same-day · 3–6 hrs',
-    imagePreset: new URL('../assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_07.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Coral & Yellow Tulips', 'Blush Ranunculus', 'Lavender Freesia', 'White Waxflower'],
@@ -151,7 +235,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 16,
     stock: 14,
     deliveryWindow: 'Next-morning courier',
-    imagePreset: new URL('../assets/images/fresh_tropical_bird_paradise_1797689299999.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_09.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Bird of Paradise', 'Crimson Anthurium', 'Pink Torch Ginger', 'White Dendrobium Orchids', 'Monstera'],
@@ -172,7 +256,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 10,
     stock: 22,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Burgundy & Peach Dahlias', 'Magenta Zinnias', 'Blue Hydrangea', 'Golden Snapdragons', 'Fresh Ferns'],
@@ -193,7 +277,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 12,
     stock: 24,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: new URL('../assets/images/bouquet_highland_roses_1797682811693.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_02.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Ivory Garden Rose', 'Deep Wine Velvet Rose', 'Blush Spray Rose', 'Silver Eucalyptus'],
@@ -214,7 +298,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 90,
     stock: 11,
     deliveryWindow: 'Next-morning courier',
-    imagePreset: new URL('../assets/images/bouquet_white_orchids_1797682812281.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_05.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Twin Phalaenopsis Spikes', 'Preserved Cushion Moss', 'Matte Stoneware Vessel'],
@@ -235,7 +319,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 365,
     stock: 19,
     deliveryWindow: 'Nationwide letterbox',
-    imagePreset: new URL('../assets/images/bouquet_dried_savanna_1797682813253.jpg', import.meta.url).href,
+    imagePreset: new URL('../assets/images/whatsapp_01.jpeg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Dried King Protea', 'Bleached Ruscus', 'Golden Wheat', 'Lotus Pods'],
@@ -254,7 +338,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     story:
       'Family-run greenhouses fed by rainwater catchment and highland morning mist. Stems are graded, hydrated, and bundled in kraft wraps within four hours of harvest.',
     harvestSchedule: 'Daily · 05:00 EAT',
-    image: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
+    image: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
     featuredCategory: 'roses',
   },
   {
@@ -267,7 +351,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     story:
       'Twelve smallholder Kenyan growers rotating open-field dahlias, snapdragons, sunflowers, and olive branches across volcanic red soil for lively farm-gate buckets.',
     harvestSchedule: 'Mon / Wed / Fri',
-    image: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
+    image: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
     featuredCategory: 'wildflowers',
   },
   {
@@ -280,7 +364,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     story:
       'Shade-grown coastal blooms nurtured under coconut palms and ocean breeze, harvested crisp for bold event statements and long-lasting home arrangements.',
     harvestSchedule: 'Tue / Thu / Sat',
-    image: new URL('../assets/images/fresh_tropical_bird_paradise_1797689299999.jpg', import.meta.url).href,
+    image: new URL('../assets/images/whatsapp_09.jpeg', import.meta.url).href,
     featuredCategory: 'bouquets',
   },
 ];
@@ -330,7 +414,7 @@ export const SUBSCRIPTION_PLANS: {
       'Rotating sunflowers, tulips, chrysanthemums, and seasonal filler stems packed flat for easy delivery.',
     basePrice: 1800,
     highlight: 'Best for apartments & gifting',
-    image: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
+    image: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
   },
   {
     id: 'sub_growers',
@@ -339,7 +423,7 @@ export const SUBSCRIPTION_PLANS: {
       'Dawn-harvested combinations of pink lilies, bicolor roses, ranunculus, and baby’s breath straight from partner farms.',
     basePrice: 2600,
     highlight: 'Most popular household plan',
-    image: new URL('../assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg', import.meta.url).href,
+    image: new URL('../assets/images/whatsapp_08.jpeg', import.meta.url).href,
   },
   {
     id: 'sub_market',
@@ -348,7 +432,7 @@ export const SUBSCRIPTION_PLANS: {
       'Generous mixed farm buckets of dahlias, hydrangeas, tropical foliage, and bold seasonal stems for homes and studios.',
     basePrice: 3350,
     highlight: 'Ideal for studios & hospitality',
-    image: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
+    image: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
   },
 ];
 
