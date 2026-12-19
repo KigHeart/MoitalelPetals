@@ -13,123 +13,123 @@ export const HERO_IMAGE = new URL('../assets/images/whatsapp_10.jpeg', import.me
 
 export const IMAGE_PRESETS = [
   {
-    label: 'WhatsApp flower photo 06',
+    label: 'White Lily & Lavender Accent Bouquet',
     url: new URL('../assets/images/whatsapp_06.jpeg', import.meta.url).href,
   },
   {
-    label: 'Kenyan Florist Wrapping Sunflowers',
+    label: 'Bright Pink Gerbera & Seasonal Mix',
     url: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 08',
+    label: 'White Lily & Yellow Accent Arrangement',
     url: new URL('../assets/images/whatsapp_08.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 07',
+    label: 'Moitalel Student Special – Floral Gift',
     url: new URL('../assets/images/whatsapp_07.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 09',
+    label: 'Fuchsia Rose & White Lily Bouquet',
     url: new URL('../assets/images/whatsapp_09.jpeg', import.meta.url).href,
   },
   {
-    label: 'Limuru Farm Dahlias & Hydrangea',
+    label: 'Pink Chrysanthemum & Garden Rose Mix',
     url: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 02',
+    label: 'Pink, Ivory & Lilac Mixed Bouquet',
     url: new URL('../assets/images/whatsapp_02.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 05',
+    label: 'Purple & White Delphinium Flower Bed',
     url: new URL('../assets/images/whatsapp_05.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 01',
+    label: 'Pink Rose & Lily Hand-Tied Bouquet',
     url: new URL('../assets/images/whatsapp_01.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 10',
+    label: 'Pink Chrysanthemum & Garden Rose Mix',
     url: new URL('../assets/images/whatsapp_10.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 11',
+    label: 'Pastel Pink Rose & Baby’s Breath Bouquet',
     url: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 12',
+    label: 'Bright Pink Gerbera & Seasonal Mix',
     url: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 13',
+    label: 'Blush Rose & Pink Lily Round Hatbox',
     url: new URL('../assets/images/whatsapp_13.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 14',
+    label: 'Pink Lily & Red Seasonal Flower Vase',
     url: new URL('../assets/images/whatsapp_14.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 15',
+    label: 'Pink & White Daisy Gift Bouquet',
     url: new URL('../assets/images/whatsapp_15.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 16',
+    label: 'White Rose & Red Accent Bouquet',
     url: new URL('../assets/images/whatsapp_16.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 17',
+    label: 'Blue Rose Round Bouquet',
     url: new URL('../assets/images/whatsapp_17.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 18',
+    label: 'Classic Red Rose Grand Bouquet',
     url: new URL('../assets/images/whatsapp_18.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 19',
+    label: 'Pink Rose & Lily Hand-Tied Bouquet',
     url: new URL('../assets/images/whatsapp_19.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 20',
+    label: 'Deep Red Rose Luxury Bouquet',
     url: new URL('../assets/images/whatsapp_20.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 21',
+    label: 'Pastel Rose & Lily Bouquet – Photo',
     url: new URL('../assets/images/whatsapp_21.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 22',
+    label: 'Pink Lily & Mixed Rose Bouquet',
     url: new URL('../assets/images/whatsapp_22.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 23',
+    label: 'Pink Rose & Lily Hand-Tied Bouquet',
     url: new URL('../assets/images/whatsapp_23.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 24',
+    label: 'Red Rose Round Bouquet',
     url: new URL('../assets/images/whatsapp_24.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 25',
+    label: 'White Lily & Purple Seasonal Bouquet',
     url: new URL('../assets/images/whatsapp_25.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 26',
+    label: 'White Lily & Purple Rose Bouquet',
     url: new URL('../assets/images/whatsapp_26.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 27',
+    label: 'Mixed Pink, White & Yellow Garden Bouquet',
     url: new URL('../assets/images/whatsapp_27.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 28',
+    label: 'Soft Pink & White Rose Bouquet',
     url: new URL('../assets/images/whatsapp_28.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 29',
+    label: 'Orange & Yellow Seasonal Bouquet',
     url: new URL('../assets/images/whatsapp_29.jpeg', import.meta.url).href,
   },
   {
-    label: 'WhatsApp flower photo 30',
+    label: 'Bright Tropical Mixed Bouquet',
     url: new URL('../assets/images/whatsapp_30.jpeg', import.meta.url).href,
   },
 ] as const;
@@ -141,9 +141,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Naivasha & Limuru, KE',
-    title: 'Roses, Lilies & Delphinium Mix',
+    title: 'White Lily & Lavender Garden Bouquet',
     description:
-      'Our everyday florist table favorite: vibrant peach and crimson Kenyan roses paired with fragrant white asiatic lilies, cobalt blue delphinium, purple statice, baby’s breath, and crisp eucalyptus wrapped in brown kraft paper.',
+      'A compact hand-tied arrangement of white lilies with soft lavender, violet and pale seasonal filler flowers, finished with fresh greenery and a simple wrap. The photograph shows the actual colour palette and style.',
     category: 'bouquets',
     occasion: 'birthday',
     price: 2450,
@@ -162,9 +162,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Rongai & Naivasha, KE',
-    title: 'Golden Sunflowers & Alstroemeria',
+    title: 'Bright Pink Gerbera Celebration Bouquet',
     description:
-      'Bright morning sunflowers hand-tied with creamy white chrysanthemums, golden solidago, lilac alstroemeria lilies, and silver eucalyptus in crinkled kraft paper and sisal twine.',
+      'A lively, rounded bouquet led by vivid pink gerbera-style blooms, with smaller seasonal pink and white flowers and fresh foliage. A cheerful choice for birthdays and everyday gifting.',
     category: 'wildflowers',
     occasion: 'everyday',
     price: 1950,
@@ -183,9 +183,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Tigoni & Kiambu, KE',
-    title: 'Pink Oriental Lily & Bicolor Roses',
+    title: 'White Lily & Yellow Accent Bouquet',
     description:
-      'Classic celebration wrap combining fragrant pink oriental lilies (with extra buds still opening), blush-tipped ivory roses, airy clouds of baby’s breath, and glossy salal greenery in sage paper.',
+      'A fresh garden-style arrangement featuring white lilies with yellow seasonal blooms and mixed greenery. Natural, airy and suited to a thoughtful gift or home display.',
     category: 'bouquets',
     occasion: 'anniversary',
     price: 2850,
@@ -204,9 +204,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Nanyuki Slopes, KE',
-    title: 'Tulips, Ranunculus & Freesia',
+    title: 'Pink & White Daisy Gift Bouquet',
     description:
-      'A lively kitchen-table pairing of coral and butter-yellow tulips, ruffled blush ranunculus, sweet-scented lavender freesia, and delicate white waxflower ready for a clear glass pitcher.',
+      'A soft pink-and-white bouquet of daisy-like blooms and delicate seasonal flowers, gathered into a neat gift wrap. Flower varieties may vary with availability.',
     category: 'letterbox',
     occasion: 'home',
     price: 3100,
@@ -225,9 +225,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Kilifi & Mombasa, KE',
-    title: 'Coastal Bird of Paradise Mix',
+    title: 'Fuchsia Roses & White Lily Bouquet',
     description:
-      'Bold East African coastal blooms: orange bird of paradise, glossy crimson anthurium, pink torch ginger, fresh white dendrobium orchids, and sculpted monstera leaves bound in sisal cord.',
+      'A bold bouquet of vivid fuchsia-pink roses paired with white lilies and fresh foliage, wrapped for a striking celebratory gift.',
     category: 'bouquets',
     occasion: 'wedding',
     price: 3350,
@@ -246,9 +246,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Limuru Ridge, KE',
-    title: 'Limuru Farm Dahlias & Hydrangea',
+    title: 'Pink Chrysanthemum & Garden Flower Mix',
     description:
-      'Harvested fresh into morning buckets: deep burgundy and peach dahlias, magenta zinnias, soft blue hydrangeas, golden snapdragons, and maidenhair fern fronds.',
+      'A generous mixed-flower arrangement in pink, magenta, white and soft green tones, combining full chrysanthemum-like blooms with seasonal garden flowers and foliage.',
     category: 'wildflowers',
     occasion: 'birthday',
     price: 2600,
@@ -267,9 +267,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Lake Naivasha, KE',
-    title: 'Highland Velvet Garden Roses',
+    title: 'Pink, Ivory & Lilac Mixed Bouquet',
     description:
-      'Cut before dawn in Lake Naivasha and hand-tied with unbleached linen. Ivory garden roses, soft blush buds, and deep wine velvet blooms framed in eucalyptus.',
+      'A delicate hand-tied bouquet blending pink and ivory blooms with lilac and purple accent flowers, finished with soft greenery. A romantic, pastel-toned arrangement.',
     category: 'roses',
     occasion: 'anniversary',
     price: 2850,
@@ -288,9 +288,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Kiambu Conservatory, KE',
-    title: 'Double-Stem White Orchid',
+    title: 'Purple & White Delphinium Garden Flowers',
     description:
-      'Sculptural white phalaenopsis orchids potted in a matte charcoal stoneware vessel with preserved moss. Thrives indoors for months with minimal watering.',
+      'A bed-style display of purple and white flowering stems arranged outdoors. This is a floral display rather than a potted orchid.',
     category: 'orchids',
     occasion: 'home',
     price: 4250,
@@ -309,9 +309,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Laikipia Plateau, KE',
-    title: 'Savanna King Protea',
+    title: 'Pink Rose & Lily Gift Bouquet',
     description:
-      'An enduring sculptural arrangement combining air-dried king protea, bleached ruscus, golden wheat, lotus pods, and silver eucalyptus. Holds its silhouette all year.',
+      'A fresh pink-toned hand-tied bouquet with roses, lily blooms and small seasonal accent flowers, wrapped in pale paper. No dried protea is visible in this photograph.',
     category: 'dried',
     occasion: 'home',
     price: 3250,
