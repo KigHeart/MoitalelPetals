@@ -13,123 +13,123 @@ export const HERO_IMAGE = new URL('../assets/images/whatsapp_10.jpeg', import.me
 
 export const IMAGE_PRESETS = [
   {
-    label: 'White Lily & Lavender Accent Bouquet',
-    url: new URL('../assets/images/whatsapp_06.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Bright Pink Gerbera & Seasonal Mix',
-    url: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'White Lily & Yellow Accent Arrangement',
-    url: new URL('../assets/images/whatsapp_08.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Moitalel Student Special – Floral Gift',
-    url: new URL('../assets/images/whatsapp_07.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Fuchsia Rose & White Lily Bouquet',
-    url: new URL('../assets/images/whatsapp_09.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Pink Chrysanthemum & Garden Rose Mix',
-    url: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Pink, Ivory & Lilac Mixed Bouquet',
-    url: new URL('../assets/images/whatsapp_02.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Purple & White Delphinium Flower Bed',
-    url: new URL('../assets/images/whatsapp_05.jpeg', import.meta.url).href,
-  },
-  {
-    label: 'Pink Rose & Lily Hand-Tied Bouquet',
+    label: "Pink and white lily hand-tied bouquet",
     url: new URL('../assets/images/whatsapp_01.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink Chrysanthemum & Garden Rose Mix',
+    label: "Bright pink rose and lily gift bouquet",
+    url: new URL('../assets/images/whatsapp_02.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Peach, blush and cream mixed bouquet",
+    url: new URL('../assets/images/whatsapp_03.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Blush pink lily and rose arrangement",
+    url: new URL('../assets/images/whatsapp_04.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Purple and white outdoor floral display",
+    url: new URL('../assets/images/whatsapp_05.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Purple, white and blush mixed bouquet",
+    url: new URL('../assets/images/whatsapp_06.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Moitalel flower promotion image",
+    url: new URL('../assets/images/whatsapp_07.jpeg', import.meta.url).href,
+  },
+  {
+    label: "White lily and seasonal greenery arrangement",
+    url: new URL('../assets/images/whatsapp_08.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Red, pink and white lily bouquet",
+    url: new URL('../assets/images/whatsapp_09.jpeg', import.meta.url).href,
+  },
+  {
+    label: "Colourful mixed market flowers",
     url: new URL('../assets/images/whatsapp_10.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pastel Pink Rose & Baby’s Breath Bouquet',
+    label: "Pastel pink mixed bouquet",
     url: new URL('../assets/images/whatsapp_11.jpeg', import.meta.url).href,
   },
   {
-    label: 'Bright Pink Gerbera & Seasonal Mix',
+    label: "Bright pink daisy and gerbera-style bouquet",
     url: new URL('../assets/images/whatsapp_12.jpeg', import.meta.url).href,
   },
   {
-    label: 'Blush Rose & Pink Lily Round Hatbox',
+    label: "Blush rose and lily round arrangement",
     url: new URL('../assets/images/whatsapp_13.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink Lily & Red Seasonal Flower Vase',
+    label: "Pink and red mixed flower arrangement",
     url: new URL('../assets/images/whatsapp_14.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink & White Daisy Gift Bouquet',
+    label: "White lily bouquet with red accents",
     url: new URL('../assets/images/whatsapp_15.jpeg', import.meta.url).href,
   },
   {
-    label: 'White Rose & Red Accent Bouquet',
+    label: "Blue rose bouquet",
     url: new URL('../assets/images/whatsapp_16.jpeg', import.meta.url).href,
   },
   {
-    label: 'Blue Rose Round Bouquet',
+    label: "Grand round red rose bouquet",
     url: new URL('../assets/images/whatsapp_17.jpeg', import.meta.url).href,
   },
   {
-    label: 'Classic Red Rose Grand Bouquet',
+    label: "Pastel pink and white mixed bouquet",
     url: new URL('../assets/images/whatsapp_18.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink Rose & Lily Hand-Tied Bouquet',
+    label: "Deep red rose bouquet",
     url: new URL('../assets/images/whatsapp_19.jpeg', import.meta.url).href,
   },
   {
-    label: 'Deep Red Rose Luxury Bouquet',
+    label: "Pink and purple mixed hand-tied bouquet",
     url: new URL('../assets/images/whatsapp_20.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pastel Rose & Lily Bouquet – Photo',
+    label: "Pink, white and green mixed bouquet",
     url: new URL('../assets/images/whatsapp_21.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink Lily & Mixed Rose Bouquet',
+    label: "Pink lily and rose arrangement",
     url: new URL('../assets/images/whatsapp_22.jpeg', import.meta.url).href,
   },
   {
-    label: 'Pink Rose & Lily Hand-Tied Bouquet',
+    label: "Pink and white seasonal bouquet",
     url: new URL('../assets/images/whatsapp_23.jpeg', import.meta.url).href,
   },
   {
-    label: 'Red Rose Round Bouquet',
+    label: "Red rose bouquet",
     url: new URL('../assets/images/whatsapp_24.jpeg', import.meta.url).href,
   },
   {
-    label: 'White Lily & Purple Seasonal Bouquet',
+    label: "Pink and white lily arrangement",
     url: new URL('../assets/images/whatsapp_25.jpeg', import.meta.url).href,
   },
   {
-    label: 'White Lily & Purple Rose Bouquet',
+    label: "Orange and yellow seasonal bouquet",
     url: new URL('../assets/images/whatsapp_26.jpeg', import.meta.url).href,
   },
   {
-    label: 'Mixed Pink, White & Yellow Garden Bouquet',
+    label: "Bright tropical mixed bouquet",
     url: new URL('../assets/images/whatsapp_27.jpeg', import.meta.url).href,
   },
   {
-    label: 'Soft Pink & White Rose Bouquet',
+    label: "Pink and white garden-style bouquet",
     url: new URL('../assets/images/whatsapp_28.jpeg', import.meta.url).href,
   },
   {
-    label: 'Orange & Yellow Seasonal Bouquet',
+    label: "White and pink mixed bouquet",
     url: new URL('../assets/images/whatsapp_29.jpeg', import.meta.url).href,
   },
   {
-    label: 'Bright Tropical Mixed Bouquet',
+    label: "Colourful turquoise, pink and white celebration arrangement",
     url: new URL('../assets/images/whatsapp_30.jpeg', import.meta.url).href,
   },
 ] as const;
@@ -141,9 +141,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Naivasha & Limuru, KE',
-    title: 'White Lily & Lavender Garden Bouquet',
+    title: 'Purple, White & Blush Seasonal Bouquet',
     description:
-      'A compact hand-tied arrangement of white lilies with soft lavender, violet and pale seasonal filler flowers, finished with fresh greenery and a simple wrap. The photograph shows the actual colour palette and style.',
+      'A hand-tied arrangement of purple and white blooms with soft blush accents and fresh greenery. The photograph shows the actual colour palette and wrapping.',
     category: 'bouquets',
     occasion: 'birthday',
     price: 2450,
@@ -162,9 +162,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Rongai & Naivasha, KE',
-    title: 'Bright Pink Gerbera Celebration Bouquet',
+    title: 'Vivid Pink Mixed Flower Bouquet',
     description:
-      'A lively, rounded bouquet led by vivid pink gerbera-style blooms, with smaller seasonal pink and white flowers and fresh foliage. A cheerful choice for birthdays and everyday gifting.',
+      'A full, rounded bouquet of vivid pink daisy- and gerbera-style flowers with smaller seasonal blooms. A bright choice for celebrations and gifting.',
     category: 'wildflowers',
     occasion: 'everyday',
     price: 1950,
@@ -183,9 +183,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Tigoni & Kiambu, KE',
-    title: 'White Lily & Yellow Accent Bouquet',
+    title: 'White Lily & Greenery Bouquet',
     description:
-      'A fresh garden-style arrangement featuring white lilies with yellow seasonal blooms and mixed greenery. Natural, airy and suited to a thoughtful gift or home display.',
+      'A natural-looking arrangement featuring white lilies, unopened lily buds and fresh foliage. The photograph does not clearly show yellow accent flowers.',
     category: 'bouquets',
     occasion: 'anniversary',
     price: 2850,
@@ -204,9 +204,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Nanyuki Slopes, KE',
-    title: 'Pink & White Daisy Gift Bouquet',
+    title: 'Pink and White Wrapped Mixed Bouquet',
     description:
-      'A soft pink-and-white bouquet of daisy-like blooms and delicate seasonal flowers, gathered into a neat gift wrap. Flower varieties may vary with availability.',
+      'A compact wrapped arrangement of pink and white seasonal flowers with rounded blooms and delicate filler. Flower varieties may vary with availability.',
     category: 'letterbox',
     occasion: 'home',
     price: 3100,
@@ -225,9 +225,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Kilifi & Mombasa, KE',
-    title: 'Fuchsia Roses & White Lily Bouquet',
+    title: 'Pink and White Lily Mixed Bouquet',
     description:
-      'A bold bouquet of vivid fuchsia-pink roses paired with white lilies and fresh foliage, wrapped for a striking celebratory gift.',
+      'A colourful hand-tied bouquet combining pink and white flowers, including prominent lily-shaped blooms and fresh foliage.',
     category: 'bouquets',
     occasion: 'wedding',
     price: 3350,
@@ -246,9 +246,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Limuru Ridge, KE',
-    title: 'Pink Chrysanthemum & Garden Flower Mix',
+    title: 'Purple, Pink & White Market Flower Mix',
     description:
-      'A generous mixed-flower arrangement in pink, magenta, white and soft green tones, combining full chrysanthemum-like blooms with seasonal garden flowers and foliage.',
+      'A mixed selection of purple, pink and white seasonal flowers, photographed as a loose market-style arrangement.',
     category: 'wildflowers',
     occasion: 'birthday',
     price: 2600,
@@ -267,9 +267,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Lake Naivasha, KE',
-    title: 'Pink, Ivory & Lilac Mixed Bouquet',
+    title: 'Pink, White & Purple Garden Bouquet',
     description:
-      'A delicate hand-tied bouquet blending pink and ivory blooms with lilac and purple accent flowers, finished with soft greenery. A romantic, pastel-toned arrangement.',
+      'A soft mixed bouquet of pink and white focal blooms with purple accents and greenery, gathered in a natural garden style.',
     category: 'roses',
     occasion: 'anniversary',
     price: 2850,
@@ -288,9 +288,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Kiambu Conservatory, KE',
-    title: 'Purple & White Delphinium Garden Flowers',
+    title: 'Purple & White Floral Display',
     description:
-      'A bed-style display of purple and white flowering stems arranged outdoors. This is a floral display rather than a potted orchid.',
+      'A long outdoor display of purple and white flowers arranged along a garden bed. This is not an orchid product.',
     category: 'orchids',
     occasion: 'home',
     price: 4250,
@@ -309,9 +309,9 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     sellerId: 'moitalel_studio',
     sellerName: 'Moitalel Studio',
     origin: 'Laikipia Plateau, KE',
-    title: 'Pink Rose & Lily Gift Bouquet',
+    title: 'Pink & White Lily Gift Bouquet',
     description:
-      'A fresh pink-toned hand-tied bouquet with roses, lily blooms and small seasonal accent flowers, wrapped in pale paper. No dried protea is visible in this photograph.',
+      'A hand-tied pink and white bouquet with lily-shaped blooms, roses and small seasonal filler flowers, finished in gift wrapping.',
     category: 'dried',
     occasion: 'home',
     price: 3250,
