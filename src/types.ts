@@ -162,4 +162,5 @@ export interface GrowerProfile {
   harvestSchedule: string;
   image: string;
   featuredCategory: FlowerCategory;
+  website?: string;
 }
