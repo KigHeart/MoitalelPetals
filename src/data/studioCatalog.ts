@@ -9,44 +9,44 @@ import type {
   SubscriptionCadence,
 } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/hero_moitalel_bouquet_1797682811391.jpg';
+export const HERO_IMAGE = new URL('../assets/images/hero_moitalel_bouquet_1797682811391.jpg', import.meta.url).href;
 
 export const IMAGE_PRESETS = [
   {
     label: 'Mixed Roses, Lilies & Delphinium',
-    url: '/src/assets/images/fresh_kenyan_roses_mix_1797689296977.jpg',
+    url: new URL('../assets/images/fresh_kenyan_roses_mix_1797689296977.jpg', import.meta.url).href,
   },
   {
     label: 'Kenyan Florist Wrapping Sunflowers',
-    url: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
+    url: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
   },
   {
     label: 'Pink Lilies & Bicolor Roses',
-    url: '/src/assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg',
+    url: new URL('../assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg', import.meta.url).href,
   },
   {
     label: 'Tulips, Ranunculus & Freesia',
-    url: '/src/assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg',
+    url: new URL('../assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg', import.meta.url).href,
   },
   {
     label: 'Tropical Bird of Paradise Mix',
-    url: '/src/assets/images/fresh_tropical_bird_paradise_1797689299999.jpg',
+    url: new URL('../assets/images/fresh_tropical_bird_paradise_1797689299999.jpg', import.meta.url).href,
   },
   {
     label: 'Limuru Farm Dahlias & Hydrangea',
-    url: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
+    url: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
   },
   {
     label: 'Highland Velvet Garden Roses',
-    url: '/src/assets/images/bouquet_highland_roses_1797682811693.jpg',
+    url: new URL('../assets/images/bouquet_highland_roses_1797682811693.jpg', import.meta.url).href,
   },
   {
     label: 'Double-Stem White Orchid',
-    url: '/src/assets/images/bouquet_white_orchids_1797682812281.jpg',
+    url: new URL('../assets/images/bouquet_white_orchids_1797682812281.jpg', import.meta.url).href,
   },
   {
     label: 'Dried Savanna King Protea',
-    url: '/src/assets/images/bouquet_dried_savanna_1797682813253.jpg',
+    url: new URL('../assets/images/bouquet_dried_savanna_1797682813253.jpg', import.meta.url).href,
   },
 ] as const;
 
@@ -67,7 +67,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 12,
     stock: 28,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: '/src/assets/images/fresh_kenyan_roses_mix_1797689296977.jpg',
+    imagePreset: new URL('../assets/images/fresh_kenyan_roses_mix_1797689296977.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Peach & Crimson Roses', 'White Asiatic Lilies', 'Blue Delphinium', 'Purple Statice', 'Baby’s Breath'],
@@ -88,7 +88,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 11,
     stock: 32,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
+    imagePreset: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Golden Sunflowers', 'White Chrysanthemums', 'Yellow Solidago', 'Lilac Alstroemeria', 'Silver Eucalyptus'],
@@ -109,7 +109,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 12,
     stock: 20,
     deliveryWindow: 'Same-day · 2–4 hrs',
-    imagePreset: '/src/assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg',
+    imagePreset: new URL('../assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Pink Oriental Lilies', 'Blush-Tipped Ivory Roses', 'White Gypsophila', 'Salal & Eucalyptus'],
@@ -130,7 +130,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 9,
     stock: 16,
     deliveryWindow: 'Same-day · 3–6 hrs',
-    imagePreset: '/src/assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg',
+    imagePreset: new URL('../assets/images/fresh_mixed_tulips_ranunculus_1797689298330.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Coral & Yellow Tulips', 'Blush Ranunculus', 'Lavender Freesia', 'White Waxflower'],
@@ -151,7 +151,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 16,
     stock: 14,
     deliveryWindow: 'Next-morning courier',
-    imagePreset: '/src/assets/images/fresh_tropical_bird_paradise_1797689299999.jpg',
+    imagePreset: new URL('../assets/images/fresh_tropical_bird_paradise_1797689299999.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Bird of Paradise', 'Crimson Anthurium', 'Pink Torch Ginger', 'White Dendrobium Orchids', 'Monstera'],
@@ -172,7 +172,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 10,
     stock: 22,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
+    imagePreset: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Burgundy & Peach Dahlias', 'Magenta Zinnias', 'Blue Hydrangea', 'Golden Snapdragons', 'Fresh Ferns'],
@@ -193,7 +193,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 12,
     stock: 24,
     deliveryWindow: 'Same-day · 2–5 hrs',
-    imagePreset: '/src/assets/images/bouquet_highland_roses_1797682811693.jpg',
+    imagePreset: new URL('../assets/images/bouquet_highland_roses_1797682811693.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Ivory Garden Rose', 'Deep Wine Velvet Rose', 'Blush Spray Rose', 'Silver Eucalyptus'],
@@ -214,7 +214,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 90,
     stock: 11,
     deliveryWindow: 'Next-morning courier',
-    imagePreset: '/src/assets/images/bouquet_white_orchids_1797682812281.jpg',
+    imagePreset: new URL('../assets/images/bouquet_white_orchids_1797682812281.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Twin Phalaenopsis Spikes', 'Preserved Cushion Moss', 'Matte Stoneware Vessel'],
@@ -235,7 +235,7 @@ export const STUDIO_CATALOG: FlowerListing[] = [
     freshnessDays: 365,
     stock: 19,
     deliveryWindow: 'Nationwide letterbox',
-    imagePreset: '/src/assets/images/bouquet_dried_savanna_1797682813253.jpg',
+    imagePreset: new URL('../assets/images/bouquet_dried_savanna_1797682813253.jpg', import.meta.url).href,
     status: 'active',
     isStudioHouse: true,
     stems: ['Dried King Protea', 'Bleached Ruscus', 'Golden Wheat', 'Lotus Pods'],
@@ -254,7 +254,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     story:
       'Family-run greenhouses fed by rainwater catchment and highland morning mist. Stems are graded, hydrated, and bundled in kraft wraps within four hours of harvest.',
     harvestSchedule: 'Daily · 05:00 EAT',
-    image: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
+    image: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
     featuredCategory: 'roses',
   },
   {
@@ -267,7 +267,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     story:
       'Twelve smallholder Kenyan growers rotating open-field dahlias, snapdragons, sunflowers, and olive branches across volcanic red soil for lively farm-gate buckets.',
     harvestSchedule: 'Mon / Wed / Fri',
-    image: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
+    image: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
     featuredCategory: 'wildflowers',
   },
   {
@@ -280,7 +280,7 @@ export const GROWER_PROFILES: GrowerProfile[] = [
     story:
       'Shade-grown coastal blooms nurtured under coconut palms and ocean breeze, harvested crisp for bold event statements and long-lasting home arrangements.',
     harvestSchedule: 'Tue / Thu / Sat',
-    image: '/src/assets/images/fresh_tropical_bird_paradise_1797689299999.jpg',
+    image: new URL('../assets/images/fresh_tropical_bird_paradise_1797689299999.jpg', import.meta.url).href,
     featuredCategory: 'bouquets',
   },
 ];
@@ -330,7 +330,7 @@ export const SUBSCRIPTION_PLANS: {
       'Rotating sunflowers, tulips, chrysanthemums, and seasonal filler stems packed flat for easy delivery.',
     basePrice: 1800,
     highlight: 'Best for apartments & gifting',
-    image: '/src/assets/images/kenyan_sunflower_bouquet_1797690358154.jpg',
+    image: new URL('../assets/images/kenyan_sunflower_bouquet_1797690358154.jpg', import.meta.url).href,
   },
   {
     id: 'sub_growers',
@@ -339,7 +339,7 @@ export const SUBSCRIPTION_PLANS: {
       'Dawn-harvested combinations of pink lilies, bicolor roses, ranunculus, and baby’s breath straight from partner farms.',
     basePrice: 2600,
     highlight: 'Most popular household plan',
-    image: '/src/assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg',
+    image: new URL('../assets/images/fresh_pink_lily_babysbreath_1797689299390.jpg', import.meta.url).href,
   },
   {
     id: 'sub_market',
@@ -348,7 +348,7 @@ export const SUBSCRIPTION_PLANS: {
       'Generous mixed farm buckets of dahlias, hydrangeas, tropical foliage, and bold seasonal stems for homes and studios.',
     basePrice: 3350,
     highlight: 'Ideal for studios & hospitality',
-    image: '/src/assets/images/kenyan_farm_dahlias_1797690357386.jpg',
+    image: new URL('../assets/images/kenyan_farm_dahlias_1797690357386.jpg', import.meta.url).href,
   },
 ];
 
