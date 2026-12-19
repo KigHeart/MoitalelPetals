@@ -9,7 +9,7 @@ import type {
   SubscriptionCadence,
 } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/fresh_kenyan_roses_mix_1797689296977.jpg';
+export const HERO_IMAGE = '/src/assets/images/hero_moitalel_bouquet_1797682811391.jpg';
 
 export const IMAGE_PRESETS = [
   {
