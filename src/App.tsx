@@ -764,7 +764,21 @@ export default function App() {
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-6">
+            <div className="space-y-2 text-xs text-[#5A635B]">
+              <p className="font-medium text-[#161B17]">Visit Moitalel Flowers</p>
+              <p>Arboretum Drive, Nairobi</p>
+              <a
+                href="https://wa.me/254745226614"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 font-medium text-[#1F4432] hover:underline underline-offset-4"
+                aria-label="Contact Moitalel Flowers on WhatsApp at 0745 226 614"
+              >
+                WhatsApp: 0745 226 614
+              </a>
+            </div>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <div className="flex flex-wrap items-center gap-5 text-xs font-medium text-[#5A635B]">
               <button type="button" onClick={() => handleNavigate('shop')} className="hover:text-[#161B17] cursor-pointer">
                 Shop
@@ -783,6 +797,7 @@ export default function App() {
               </button>
             </div>
             <PWAInstallButton variant="subtle" />
+            </div>
           </div>
         </div>
         <div className="border-t border-[#F0F2EE]">
