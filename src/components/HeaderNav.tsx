@@ -31,13 +31,13 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
 }) => {
   return (
     <>
-      <header className="sticky top-0 z-30 h-12 md:h-16 bg-[#F8F9F7]/92 backdrop-blur-md border-b border-[#E2E6DF]">
+      <header className="sticky top-0 z-30 h-14 md:h-[76px] bg-[#FBFAF6]/95 backdrop-blur-md border-b border-[#E2E6DF]">
         <div className="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-8">
           {/* Zone 1: Single text element wordmark */}
           <button
             type="button"
             onClick={() => onNavigate('shop')}
-            className="font-display text-lg md:text-xl font-semibold tracking-tight text-[#161B17] hover:text-[#1F4432] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="font-display text-xl md:text-2xl font-medium tracking-[-0.04em] text-[#294333] hover:text-[#1F4432] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             Moitalel Flowers
           </button>
@@ -45,7 +45,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
           {/* Zone 2: 5 concise single-line nav links */}
           <nav
             aria-label="Primary navigation"
-            className="hidden md:flex items-center gap-7 text-sm font-medium"
+            className="hidden md:flex items-center gap-8 text-[13px] font-medium tracking-wide"
           >
             {DESKTOP_LINKS.map((link) => {
               const isActive =
@@ -76,7 +76,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               type="button"
               onClick={onOpenCart}
               aria-label={`Open shopping bag with ${cartCount} items`}
-              className="inline-flex items-center justify-center gap-2 min-h-[36px] md:min-h-[40px] px-3.5 md:px-4 py-1.5 md:py-2 rounded-lg bg-[#1F4432] text-white text-xs md:text-sm font-medium hover:bg-[#163325] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 min-h-[36px] md:min-h-[40px] px-3.5 md:px-4 py-1.5 md:py-2 rounded-full bg-[#294333] text-white text-xs md:text-sm font-medium hover:bg-[#163325] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <ShoppingBag className="w-3.5 h-3.5 md:w-4 md:h-4" />
               <span className="tabular-nums">Bag{cartCount > 0 ? ` (${cartCount})` : ''}</span>
