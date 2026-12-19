@@ -72,3 +72,42 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Moitalel editorial storefront refinements */
+:root {
+  color-scheme: light;
+}
+
+::selection {
+  background: #294333;
+  color: #fff;
+}
+
+html {
+  background: #fbfaf6;
+}
+
+body {
+  background: #fbfaf6;
+}
+
+button, a, input, select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+@media (min-width: 768px) {
+  #catalog {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .group img {
+    will-change: transform;
+  }
+}
