@@ -19,10 +19,10 @@ export const GrowersView: React.FC<GrowersViewProps> = ({
         <div className="max-w-2xl">
           <p className="text-xs font-medium text-[#5A635B]">Origin &amp; provenance</p>
           <h1 className="mt-1 font-display text-3xl sm:text-4xl font-medium text-[#161B17]">
-            Partner growers &amp; collectives
+            Kenyan flower farms
           </h1>
           <p className="mt-2 text-sm text-[#5A635B] leading-relaxed">
-            Every arrangement on Moitalel Flowers traces straight to a working farm, highland greenhouse, or independent studio—cutting out auction delays for longer vase life.
+            Meet established flower farms in Kenya's growing regions. These are independently operated farms; Moitalel Flowers does not claim a supply partnership unless one is agreed directly.
           </p>
         </div>
         <button
@@ -61,9 +61,14 @@ export const GrowersView: React.FC<GrowersViewProps> = ({
               </h2>
               <p className="text-sm font-medium text-[#1F4432]">{grower.specialty}</p>
               <p className="text-sm text-[#5A635B] leading-relaxed max-w-lg">{grower.story}</p>
+              {grower.website && (
+                <a href={grower.website} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 min-h-[40px] mr-5 text-sm font-medium text-[#1F4432] underline underline-offset-4 decoration-[#D4DAD0] hover:decoration-[#1F4432]">
+                  Official farm website <ArrowRight className="w-4 h-4" />
+                </a>
+              )}
               <button
                 type="button"
-                onClick={() => onShopCategory(grower.featuredCategory)}
+                onClick={() => onShopCategory(grower.featuredCategory)
                 className="inline-flex items-center gap-1.5 min-h-[40px] text-sm font-medium text-[#161B17] hover:text-[#1F4432] underline underline-offset-4 decoration-[#D4DAD0] hover:decoration-[#1F4432] cursor-pointer"
               >
                 <span>Shop {grower.featuredCategory}</span>
